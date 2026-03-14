@@ -1,0 +1,139 @@
+/* ========================================
+   动画样式补充
+   ======================================== */
+
+/* 成就列表样式 */
+.achievements-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.achievement {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #f8f8f8;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.achievement.unlocked {
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(255, 215, 0, 0.05) 100%);
+    border: 2px solid rgba(255, 215, 0, 0.3);
+}
+
+.achievement.locked {
+    opacity: 0.6;
+}
+
+.achievement-icon {
+    font-size: 2rem;
+}
+
+.achievement-info {
+    flex: 1;
+}
+
+.achievement-info h4 {
+    margin: 0 0 4px 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+.achievement-info p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.achievement-status {
+    font-size: 1.2rem;
+}
+
+/* 情话列表样式 */
+.quotes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.quote-item {
+    padding: 12px 16px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    transition: all 0.2s ease;
+}
+
+.quote-item:hover {
+    background: #fff0f3;
+}
+
+/* 设置列表样式 */
+.settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.setting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: #f8f8f8;
+    border-radius: 12px;
+}
+
+.setting-item span:first-child {
+    color: #666;
+}
+
+.setting-item span:last-child {
+    font-weight: 600;
+    color: #FF6B9D;
+}
+
+/* 模态框内容样式 */
+.modal-body h2 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.modal-body h3 {
+    margin: 20px 0 12px 0;
+    color: #FF6B9D;
+    font-size: 1.1rem;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #ffe4ec;
+}
+
+/* 滚动条样式 */
+.achievements-list::-webkit-scrollbar,
+.quotes-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.achievements-list::-webkit-scrollbar-track,
+.quotes-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.achievements-list::-webkit-scrollbar-thumb,
+.quotes-list::-webkit-scrollbar-thumb {
+    background: #FFB6C1;
+    border-radius: 3px;
+}
+
+.achievements-list::-webkit-scrollbar-thumb:hover,
+.quotes-list::-webkit-scrollbar-thumb:hover {
+    background: #FF6B9D;
+}
